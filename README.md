@@ -1,14 +1,3 @@
-pip install dotenv
-
-fastapi
-uvicorn
-jinja2
-python-dotenv
-google-genai
-pydantic
-
-
-
 Hi, I'm Swathi 👋
 
 🚀 Senior DevOps & Platform Engineer | DevSecOps | Automation | AI/GenAI
