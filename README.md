@@ -1,141 +1,57 @@
-Hi, I'm Swathi 👋
+Hi, I'm Swathi Kokku 👋
 
-🚀 Senior DevOps & Platform Engineer | DevSecOps | Automation | AI/GenAI
-
-Senior Engineering professional with 13+ years of IT experience across
-DevOps, Platform Engineering, Automation, AI/GenAI and Software Testing,
-including 10+ years of hands-on DevOps experience.
-
----
+🚀 Principal Engineer — Agentic AI, GenAI & Cloud Platform Architecture
+Principal AI & Cloud Platform Architect with 13+ years of enterprise engineering experience, specializing in stateful Agentic AI workflows, RAG architectures, predictive Machine Learning, and large-scale Kubernetes & DevSecOps platforms.
 
 👩‍💻 About Me
 
-- 🔹 13+ years of experience in Software Engineering
-- 🔹 10+ years of hands-on DevOps & CI/CD experience
-- 🔹 Strong background in Automation & Software Testing
-- 🔹 Experience with cloud-native platforms and Kubernetes
-- 🔹 Infrastructure as Code using Terraform
-- 🔹 Configuration & automation using Ansible
-- 🔹 DevSecOps, security automation and vulnerability management
-- 🔹 CI/CD using Jenkins and GitHub Actions
-- 🔹 GitOps and Kubernetes deployments
-- 🔹 Observability, logging and production troubleshooting
-- 🔹 Currently strengthening Python and practical AI/GenAI engineering
-
----
+• 🔹 13+ years of enterprise engineering experience across Oracle (MTS → PMTS) and Fiorano
+• 🔹 7+ years architecting cloud-native platforms and 100+ node Kubernetes (OKE) execution ecosystems
+• 🔹 Agentic AI & RAG Systems: Stateful multi-agent workflows (LangGraph, CrewAI), Model Context Protocol (FastMCP) servers, and Agentic / Hybrid / GraphRAG (Neo4j) pipelines
+• 🔹 Machine Learning & NLP: End-to-end data preprocessing, predictive modeling (Scikit-Learn, TensorFlow, XGBoost, Random Forest, K-Means), and NLP log/defect analytics (SpaCy, NLTK, NER, TF-IDF)
+• 🔹 Infrastructure as Code & Containerization: Onboarded 8+ enterprise Fusion Middleware products into Docker/Podman containers and automated multi-team flows with Terraform and Ansible (cutting provisioning from 3 days to <2 hours)
+• 🔹 CI/CD, DevSecOps & API Security: Automated quality gates (Jenkins, GitHub Actions), IaC/security scanning (TFLint, Checkov, STAAS, CVE management), ELK/Grafana observability, and OWSM API security (OAuth 2.0, JWT, SAML, WS-Security)
 
 🛠️ Tech Stack
 
-DevOps & Platform Engineering
------------------------------
-- Jenkins
-- GitHub Actions
-- Docker
-- Kubernetes
-- Terraform
-- Ansible
-- Argo CD
-- GitOps
-- CI/CD
-- Cloud Platforms
 
-DevSecOps
----------
-- SAST
-- SCA / Dependency Scanning
-- Container Security
-- IaC Security
-- Secrets Management
-- Kubernetes RBAC
-- Security Gates
-- Vulnerability Management
+Agentic AI, GenAI & LLMOps
 
-Programming & Automation
-------------------------
-- Python
-- Java
-- Bash
-- REST APIs
-- Test Automation
-- Selenium
-- TestNG
+• Agent Orchestration: LangGraph (StateGraph, Checkpoints, SubGraphs, Human-in-the-Loop), CrewAI, Google ADK, PhiData, FastMCP, n8n
+• RAG & Retrieval: Agentic RAG, Hybrid RAG, GraphRAG (Neo4j, Cypher), Corrective RAG (CRAG), FAISS, Chroma, Re-ranking
+• LLMOps & Fine-Tuning: LangSmith (Tracing & Token Telemetry), LLM Evaluation Harnesses, Hugging Face (Transformers, PEFT, LoRA, QLoRA), FastAPI Model APIs, Prompt Engineering (CoT, ReAct, Few-Shot), Guardrails
 
-AI / GenAI
-----------
-Currently building practical knowledge and projects around:
+Machine Learning, Deep Learning & NLP
 
-- Python for AI
-- LLMs
-- Prompt Engineering
-- RAG
-- Embeddings
-- Vector Databases
-- AI Agents
-- LangChain
-- LangGraph
-- MCP
-- LLMOps
-- AI Platform Engineering
+• Data Science & ML: Scikit-Learn, Pandas, NumPy, Matplotlib, Seaborn, EDA, Data Cleansing, Regression, SVM, Random Forest, XGBoost, LightGBM, K-Means, PCA
+• Deep Learning & NLP: TensorFlow, Keras, PyTorch, ANN, CNN, RNN (LSTM), SpaCy, NLTK, Tokenization, Lemmatization, NER, TF-IDF
 
----
+Cloud-Native, Platform & DevSecOps
 
-🎯 Current Focus
-----------------
-DevOps → Platform Engineering → AI Platform Engineering
+• Cloud & Containers: Kubernetes (OKE), Docker, Podman, Terraform, Ansible, GitOps, Argo CD, OCI, GCP, Azure, Linux
+• CI/CD & Security: Jenkins Shared Libraries, GitHub Actions, TFLint, Checkov, STAAS, CVE Remediation, Kubernetes RBAC, OWSM, OAuth 2.0, JWT
+• Observability: ELK Stack (Elasticsearch, Logstash, Kibana), Grafana, AppDynamics
 
-My current focus is combining my existing DevOps and platform engineering
-experience with practical AI/GenAI engineering.
+Languages & Frameworks
 
-LLM → RAG → Agents → LangGraph → MCP → LLMOps → AI Platform Architecture
+• Python • Core Java • FastAPI • REST (JAX-RS) • SOAP (JAX-WS) • Bash/Shell • TestNG • Gradle
 
----
+🚀 Featured Projects
 
-🚀 Projects
-------------
- 🔧 DevOps & DevSecOps
-----------------------
-- CI/CD Pipeline Automation
-- Kubernetes Deployment Patterns
-- Terraform Infrastructure Automation
-- DevSecOps Pipeline
-- GitOps with Argo CD
-- Python-based DevOps Automation
 
- 🤖 AI / GenAI
----------------
-- RAG-based Knowledge Assistant
-- AI-powered DevOps Assistant
-- Agentic AI workflows
-- LLM application deployment
-- AI Platform Engineering
+🤖 Agentic AI & RAG Systems
 
-More projects will be added as I build and learn.
+• Multi-Agent Engineering & Root-Cause Diagnostics Assistant — Orchestrator-worker workflow (LangGraph, FastMCP, FastAPI, LangSmith) with human-in-the-loop gates and custom MCP servers querying live ELK logs and Jira defects.
+• Agentic & GraphRAG Security Policy Assistant — Self-correcting Agentic RAG & GraphRAG pipeline (LangGraph, Neo4j, FAISS, Gemini, Docker) with dynamic routing, relevance grading, and guardrails over architecture diagrams and OAuth 2.0 / OWSM guides.
+• Multi-Model LLM Router & Fine-Tuned Inference Gateway — Containerized FastAPI gateway dynamically routing between fine-tuned open-source Hugging Face PEFT (LoRA/QLoRA) models and cloud LLM APIs (OpenAI, Gemini).
 
----
+🔧 Cloud Platform, IaC & DevSecOps
 
-🏗️ Engineering Interests
-------------------------
-- DevOps & Platform Engineering
-- Cloud-Native Engineering
-- Kubernetes
-- DevSecOps
-- Infrastructure Automation
-- CI/CD & GitOps
-- Observability
-- Python Automation
-- Generative AI
-- Agentic AI
-- LLMOps
-- AI Platform Architecture
+• Multi-Product Kubernetes & Containerization Blueprint — Scalable container execution patterns (Kubernetes, Docker, Podman, GitOps) for high-concurrency enterprise workloads.
+• End-to-End Terraform & Ansible Provisioning Automation — Reproducible IaC modules (Terraform, Ansible, TFLint, Checkov) with shift-left DevSecOps policy gates.
+• CI/CD Quality Gates & Observability Stack — Automated pipeline templates (Jenkins, GitHub Actions, ELK, Grafana) for rapid validation and log telemetry.
 
----
+🎯 Architecture Focus
 
-📌 Career Direction
--------------------
-Building on 13+ years of senior engineering experience and deep DevOps
-expertise to move toward **AI/GenAI Platform Engineering and
-AI Architect-type roles**.
-
----
-
-⭐ Thanks for visiting my profile!
+Cloud-Native Platforms + DevSecOps + Predictive ML/NLP + Stateful Agentic AI (LangGraph & MCP) → Enterprise AI Platform Architecture
+⭐ Thanks for visiting! Connect with me on LinkedIn.
