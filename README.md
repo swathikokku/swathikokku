@@ -1,12 +1,12 @@
 Hi, I'm Swathi Kokku 👋
 
 🚀 Principal Engineer — Agentic AI, GenAI & Cloud Platform Architecture
-Principal AI & Cloud Platform Architect with 13+ years of enterprise engineering experience, specializing in stateful Agentic AI workflows, RAG architectures, predictive Machine Learning, and large-scale Kubernetes & DevSecOps platforms.
+Principal AI & Cloud Platform Architect with 14+ years of enterprise engineering experience (including 11+ years at Oracle as PMTS), specializing in stateful Agentic AI workflows, RAG architectures, predictive Machine Learning, and large-scale Kubernetes & DevSecOps platforms.
 
 👩‍💻 About Me
 
-• 🔹 13+ years of enterprise engineering experience across Oracle (MTS → PMTS) and Fiorano
-• 🔹 7+ years architecting cloud-native platforms and 100+ node Kubernetes (OKE) execution ecosystems
+• 🔹 14+ years of enterprise engineering experience across Oracle (MTS → PMTS) and Fiorano
+• 🔹 10+ years architecting cloud-native platforms and 100+ node Kubernetes (OKE) execution ecosystems
 • 🔹 Agentic AI & RAG Systems: Stateful multi-agent workflows (LangGraph, CrewAI), Model Context Protocol (FastMCP) servers, and Agentic / Hybrid / GraphRAG (Neo4j) pipelines
 • 🔹 Machine Learning & NLP: End-to-end data preprocessing, predictive modeling (Scikit-Learn, TensorFlow, XGBoost, Random Forest, K-Means), and NLP log/defect analytics (SpaCy, NLTK, NER, TF-IDF)
 • 🔹 Infrastructure as Code & Containerization: Onboarded 8+ enterprise Fusion Middleware products into Docker/Podman containers and automated multi-team flows with Terraform and Ansible (cutting provisioning from 3 days to <2 hours)
